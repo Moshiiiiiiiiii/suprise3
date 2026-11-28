@@ -184,6 +184,15 @@ document.querySelector('#choose-pictures').addEventListener('click', () => {
   heartRain();
 });
 
+document.querySelector('#pictures-return').addEventListener('click', () => {
+  document.body.classList.remove('pictures-only');
+  document.body.classList.add('mode-locked');
+  surpriseMenu.hidden = false;
+  window.scrollTo({ top: 0, behavior: 'instant' });
+  document.querySelector('#choose-pictures').focus({ preventScroll: true });
+  heartRain();
+});
+
 const savedBackground = localStorage.getItem('for-us-letter-background');
 if (savedBackground) letterBackdrop.style.backgroundImage = `linear-gradient(#2c090350,#2c090350),url("${savedBackground}")`;
 
