@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff1f3">
+  <meta name="description" content="A little place for our favorite story.">
+  <title>For Us — A Little Love Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <section class="welcome-gate" id="welcome-gate" aria-labelledby="gate-title">
+    <div class="gate-glow gate-glow-one"></div><div class="gate-glow gate-glow-two"></div>
+    <div class="gate-card">
+    
+      <p class="gate-eyebrow">A LITTLE SOMETHING, JUST FOR YOU</p>
+      <h1 id="gate-title">Enter a<br><em>code.</em></h1>
+      <p class="gate-copy">To proceed enter<br>the code</p>
+      <form id="gate-form" class="gate-form">
+        <label class="visually-hidden" for="gate-code">Four digit passcode</label>
+        <input id="gate-code" class="gate-code" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" aria-describedby="gate-message" autofocus>
+        <div class="pin-dots" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <p class="gate-message" id="gate-message" aria-live="polite">A little hint: our monthsary date ♡</p>
+        <div class="keypad" aria-label="Passcode keypad">
+          <button type="button" data-key="1">1</button><button type="button" data-key="2">2</button><button type="button" data-key="3">3</button>
+          <button type="button" data-key="4">4</button><button type="button" data-key="5">5</button><button type="button" data-key="6">6</button>
+          <button type="button" data-key="7">7</button><button type="button" data-key="8">8</button><button type="button" data-key="9">9</button>
+          <button type="button" class="key-clear" data-key="clear">Clear</button><button type="button" data-key="0">0</button><button type="button" class="key-delete" data-key="delete" aria-label="Delete last digit">⌫</button>
+        </div>
+        <button type="submit" class="unlock-button">Enter </button>
+      </form>
+      <p class="gate-signoff">made with love, always</p>
+    </div>
+    <span class="gate-side-note">YOU + ME · ALWAYS</span>
+  </section>
+  <div class="wrong-code-modal" id="wrong-code-modal" role="alertdialog" aria-modal="true" aria-labelledby="wrong-code-title" hidden>
+    <div class="wrong-code-card">
+      <img src="assets/wrong-code-kitten.png" alt="A grumpy little kitten">
+      <p id="wrong-code-title">Dimo alam dimonako love</p>
+      <button type="button" id="try-again">Try again</button>
+    </div>
+  </div>
+  <section class="surprise-menu" id="surprise-menu" aria-labelledby="surprise-title" hidden>
+    <div class="menu-card">
+      <span class="menu-heart">♥</span><p class="gate-eyebrow">YOUR LITTLE SURPRISE</p>
+      <h1 id="surprise-title">How shall we<br><em>begin?</em></h1>
+      <p class="menu-copy">Choose a little something, made just for you.</p>
+      <div class="surprise-options">
+        <button class="surprise-option" id="choose-letter" type="button"><span class="option-icon option-icon--gif"><img src="assets/mochi-cat-kiss.gif" alt="Mochi cat blowing you a kiss"></span><span class="option-title">A love letter</span><span class="option-copy">A few words from my heart</span><span class="option-arrow">↗</span></button>
+        <button class="surprise-option" id="choose-pictures" type="button"><span class="option-icon option-icon--gif"><img src="assets/meong-cat-box.gif" alt="Meong cat peeking out of a box"></span><span class="option-title">Our pictures</span><span class="option-copy">Little moments, kept close</span><span class="option-arrow">↗</span></button>
+      </div>
+      <p class="gate-signoff">either way, it's always you ♡</p>
+    </div>
+  </section>
+  <section class="letter-view" id="letter-view" aria-labelledby="letter-title" hidden>
+    <div class="letter-backdrop" id="letter-backdrop"></div>
+    <div class="letter-toolbar"><button type="button" class="letter-back" id="letter-back">← <span>Back to surprises</span></button></div>
+    <div class="letter-stage" id="letter-stage">
+      <p class="envelope-kicker">A LITTLE NOTE, SEALED JUST FOR YOU</p>
+      <button class="envelope" id="open-envelope" type="button" aria-label="Open your love letter" aria-controls="postcard" aria-expanded="false">
+        <span class="envelope-back" aria-hidden="true"></span>
+        <span class="envelope-paper" aria-hidden="true"><span>FOR YOU</span><b>♥</b></span>
+        <span class="envelope-pocket" aria-hidden="true"></span>
+        <span class="envelope-flap" aria-hidden="true"></span>
+        <span class="envelope-seal" aria-hidden="true">♥</span>
+      </button>
+      <p class="envelope-hint">Tap the envelope to open your letter</p>
+    </div>
+    <article class="postcard" id="postcard" hidden>
+      <div class="postmark" aria-hidden="true"><span>LOVE</span><b>♥</b><small>ALWAYS</small></div>
+      <p class="postcard-kicker">A LITTLE NOTE FOR YOU</p>
+      <h1 id="letter-title">To my <em>Cutie Baby</em></h1>
+      <div class="postcard-rule"><span>♥</span></div>
+      <div class="letter-layout">
+        <div class="postcard-copy">
+          <p> Happy Monthsarry babyy another month nanaman for us letsgoo</p>
+          <p>Thank you baby for everything love you still strong after na lahat nang pinagdaanan natin na away you still to stay on me lagi kapo nandyaan for me </p>
+          <p>I want you to know na kahit anong mangyari nandito para ako sayo love im always supporting you sa lahat ng problems mo we gonna solve it together lahat ng away tampuhan natin malalagpasan din natin yan</p>
+          <p>Im so excited na makita kapo and mahugg ng sobrang higpit kanya laban lang loveee kaya natin to hehee pa item kalang late game hehee iloveeyouu</p>
+          <p class="postcard-signoff">I love you so much, my babyy. - From your baby. <span>♡</span></p>
+        </div>
+        <figure class="letter-gif"><img src="assets/scuba-cat.gif" alt="A little dancing scuba cat"><figcaption>Scubaaaa</figcaption></figure>
+      </div>
+      <div class="postcard-footer"><span>To your Baby</span></div>
+    </article>
+    <span class="letter-flower flower-left" aria-hidden="true">✿</span><span class="letter-flower flower-right" aria-hidden="true">♥</span>
+  </section>
+  <section class="music-player" id="music-player" aria-label="Music player" hidden>
+    <audio id="love-song" preload="metadata"><source src="assets/rex-orange-county-amazing.mp3" type="audio/mpeg"></audio>
+    <div class="player-track">
+      <div class="album-art"><img src="assets/who-cares-cover.png" alt="Who Cares? album artwork"></div>
+      <div class="track-meta"><span class="track-title">AMAZING</span><span class="track-artist">Rex Orange County</span></div>
+    </div>
+    <div class="player-controls">
+      <button class="play-toggle" id="music-toggle" type="button" aria-label="Play AMAZING"><span id="play-icon">▶</span></button>
+      <div class="progress-wrap"><div class="track-time"><span id="current-time">0:00</span><span id="duration">0:00</span></div><input id="song-progress" class="song-progress" type="range" min="0" max="100" value="0" aria-label="Song progress"></div>
+    </div>
+    <div class="player-volume"><span aria-hidden="true">♫</span><input id="song-volume" type="range" min="0" max="1" step="0.01" value="0.72" aria-label="Volume"></div>
+  </section>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="For Us, home"><span class="mark">✳</span> for us<span class="wordmark-period">.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#story">Our story</a><a href="#love-notes">Love notes</a><a href="#moments">Little moments</a>
+    </nav>
+    <button class="date-button" id="date-open" type="button"><span class="date-icon">♡</span><span id="date-label">Set our date</span></button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE CORNER OF THE WORLD <span class="eyebrow-line"></span></p>
+        <h1>My favorite<br>place is <em>beside you.</em></h1>
+        <p class="hero-intro">To my favorite person — here's to every ordinary day that feels like magic just because it's ours.</p>
+        <a class="primary-link" href="#story">A note for you <span>↘</span></a>
+        <button class="heart-button" id="heart-button" type="button" aria-label="Send a shower of hearts"><span>♥</span> Tap for butterflies</button>
+        <div class="hero-footnote"><span class="tiny-heart">♥</span> made with all my love <span class="footnote-dot">·</span> always and in all ways</div>
+      </div>
+      <div class="hero-art" aria-label="A photo placeholder for a favorite picture together">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="sun-disc"></div>
+        <div class="photo-card hero-photo" data-photo-slot="Our favorite photo">
+          <div class="photo-placeholder"><span class="placeholder-cross">＋</span><span>YOUR FAVORITE PHOTO HERE</span><small>Replace this card with a photo of you two</small></div>
+        </div>
+        <div class="photo-sticker">you + me <span>♥</span></div>
+        <span class="art-sparkle sparkle-a">✳</span><span class="art-sparkle sparkle-b">✴</span>
+        <div class="art-caption">the best part<br>of every day <span>♡</span></div>
+        <div class="photo-index">01 <span>/</span> OUR LITTLE UNIVERSE</div>
+      </div>
+      <a class="scroll-cue" href="#story"><span class="scroll-line"></span> SCROLL A LITTLE</a>
+    </section>
+
+    <section class="counter-band" aria-label="Our time together">
+      <div class="counter-heading"><span class="tiny-heart">♥</span><span>Since our beginning</span></div>
+      <p class="counter-subtitle" id="counter-caption">Every day with you is my favorite.</p>
+      <div class="counter" aria-live="polite">
+        <div class="counter-unit"><span class="counter-value" id="days">—</span><span class="counter-label">days</span></div><span class="counter-separator">·</span>
+        <div class="counter-unit"><span class="counter-value" id="hours">—</span><span class="counter-label">hours</span></div><span class="counter-separator">·</span>
+        <div class="counter-unit"><span class="counter-value" id="minutes">—</span><span class="counter-label">minutes</span></div><span class="counter-separator">·</span>
+        <div class="counter-unit"><span class="counter-value" id="seconds">—</span><span class="counter-label">seconds</span></div>
+      </div>
+      <span class="counter-note">and counting ♡</span>
+      <span class="band-flower" aria-hidden="true">✳</span>
+    </section>
+
+    <section class="story section" id="story">
+      <div class="section-kicker"><span>01</span><span class="kicker-rule"></span> A NOTE FROM ME</div>
+      <div class="story-grid">
+        <div class="story-title"><p class="eyebrow">MY DEAREST,</p><h2>It's always<br>been <em>you.</em></h2><span class="hand-heart">♡</span></div>
+        <div class="letter"><p class="letter-lede">Somehow, the little things became my favorite things.</p><p>Your laugh from the next room. The way we turn a regular Tuesday into a story we tell again. Knowing that wherever we are, I get to call it <em>our place.</em></p><p>Thank you for being my person, my soft place to land, and my favorite hello. Whatever the next chapter looks like, I already know I want to read it with you.</p><p class="letter-signoff">All my love, always <span>♡</span></p></div>
+      </div>
+    </section>
+
+    <section class="love-notes section" id="love-notes">
+      <div class="section-kicker"><span>♡</span><span class="kicker-rule"></span> A FEW THINGS I ADORE</div>
+      <div class="reasons-card">
+        <span class="reasons-flower">♥</span><p class="eyebrow">ONE OF A MILLION REASONS</p>
+        <p class="reason-text" id="reason-text" aria-live="polite">The way you make even the quiet moments feel special.</p>
+        <button class="reason-button" id="reason-button" type="button">Tell me another <span>↗</span></button>
+        <span class="reason-count" id="reason-count">01 / 08</span>
+      </div>
+    </section>
+
+    <section class="moments section" id="moments">
+      <div class="section-kicker"><span>02</span><span class="kicker-rule"></span> Pictures</div>
+      <div class="moments-heading"><h2>Our Memories<br></h2><p><br>Cutie picture of my babyy</p></div>
+      <div class="gallery">
+        <figure class="gallery-card gallery-tall has-photo" data-photo-slot="The first photo"><img src="assets/photos/portrait-1.jpg" alt="A close-up portrait"><span class="gallery-number">01</span><figcaption class="gallery-caption">that first little adventure <i>♡</i></figcaption></figure>
+        <figure class="gallery-card gallery-short has-photo" data-photo-slot="A silly little moment"><img src="assets/photos/portrait-2.jpg" alt="A close-up portrait"><span class="gallery-number">02</span><figcaption class="gallery-caption">the one that still makes me laugh <i>♡</i></figcaption></figure>
+        <figure class="gallery-card gallery-tall has-photo" data-photo-slot="A favorite day"><img src="assets/photos/portrait-3.jpg" alt="A close-up portrait"><span class="gallery-number">03</span><figcaption class="gallery-caption">one of my favorite days <i>♡</i></figcaption></figure>
+        <figure class="gallery-card gallery-short has-photo" data-photo-slot="A cozy selfie"><img src="assets/photos/portrait-4.jpg" alt="A close-up portrait"><span class="gallery-number">04</span><figcaption class="gallery-caption">a little moment I keep close <i>♡</i></figcaption></figure>
+        <figure class="gallery-card gallery-tall has-photo" data-photo-slot="A sweet memory"><img src="assets/photos/portrait-5.jpg" alt="A sweet portrait"><span class="gallery-number">05</span><figcaption class="gallery-caption">my favorite kind of day <i>♡</i></figcaption></figure>
+        <figure class="gallery-card gallery-short has-photo" data-photo-slot="One more favorite photo"><img src="assets/photos/portrait-6.jpg" alt="Another close-up portrait"><span class="gallery-number">06</span><figcaption class="gallery-caption">one more for the memory book <i>♡</i></figcaption></figure>
+        <figure class="gallery-card gallery-wide has-photo" data-photo-slot="Our game memory"><img src="assets/photos/game-memory.png" alt="A game screenshot of us together in the grass"><span class="gallery-number">07</span><figcaption class="gallery-caption">one more favorite game together <i>♡</i></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="promise">
+      <span class="promise-star">♥</span><p class="eyebrow">A LITTLE PROMISE</p><h2>Here's to us,<br><em>and everything ahead.</em></h2><p class="promise-note">More sunsets, more inside jokes, more choosing each other.<br>Happy monthsary, my love.</p><button class="send-love" id="send-love" type="button">Send a little love <span>♥</span></button>
+    </section>
+  </main>
+  <footer><a class="wordmark" href="#home"><span class="mark">✳</span> for us<span class="wordmark-period">.</span></a><span>the best thing is doing life with you <span class="tiny-heart">♥</span></span><a class="back-top" href="#home">BACK TO TOP ↑</a></footer>
+
+  <dialog id="date-dialog" class="date-dialog">
+    <form method="dialog" id="date-form">
+      <button class="dialog-close" value="cancel" aria-label="Close">×</button>
+      <span class="dialog-heart">♡</span><p class="eyebrow">THE DAY IT ALL BEGAN</p><h2>Our little<br><em>beginning.</em></h2>
+      <label for="start-date">Choose your special date</label><input id="start-date" type="date" required>
+      <label class="time-label" for="start-time">And, if you like, the time too</label><input id="start-time" type="time" value="00:00">
+      <button class="save-date" type="submit" value="save">Save our date <span>♡</span></button>
+      <p class="dialog-note">Only saved on this device. Change it anytime.</p>
+    </form>
+  </dialog>
+</body>
+</html>
