@@ -85,3 +85,7 @@ body.mode-locked>header,body.mode-locked>main,body.mode-locked>footer{display:no
 .gallery-card{cursor:default}
 .gallery-wide{grid-column:span 2;aspect-ratio:16/9;margin-top:0}
 @media(max-width:650px){.gallery-wide{grid-column:1 / -1;aspect-ratio:16/9}}
+.pictures-return{position:absolute;top:24px;left:clamp(24px,8vw,130px);z-index:5;display:inline-flex;align-items:center;gap:8px;border:1px solid #d9aeb4;background:#fffaf6e8;color:#8f3b4c;padding:12px 16px;font:9px var(--sans);letter-spacing:.8px;text-transform:uppercase;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.pictures-return:hover{background:#a92d4a;color:#fff;transform:translateX(-2px)}
+.pictures-return:focus-visible{outline:2px solid #c9556a;outline-offset:4px}
+@media(max-width:650px){.pictures-return{top:16px;left:6%;padding:10px 12px;font-size:8px}}
